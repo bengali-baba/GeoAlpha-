@@ -1,0 +1,7 @@
+event_id,event_date,event_name,category,severity,region,description
+E001,2022-02-24,Russia Ukraine Invasion,Military conflict,5,Europe,Full scale invasion of Ukraine
+E002,2022-03-08,US Russian Oil Import Ban,Energy sanctions,4,Global,US announced a ban on Russian oil imports
+E003,2023-10-07,Israel Hamas War Begins,Military conflict,5,Middle East,Outbreak of war in the Middle East
+E004,2024-04-13,Iran Israel Attack,Military escalation,5,Middle East,Direct Iran Israel escalation
+E005,2024-11-05,US Presidential Election,Political event,3,United States,US election and potential policy changes
+E006,2025-06-13,Israel Iran Conflict Escalation,Military escalation,5,Middle East,Military escalation between Israel and Iran
